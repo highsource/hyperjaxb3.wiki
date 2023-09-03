@@ -680,7 +680,7 @@ The `hj:persistence` element may contain a number of sub-elements which customiz
 Icon
 As the matter of fact, Hyperjaxb3 uses the `hj:persistence` element internally to define the default mappings:
 
--   [DefaultCustomizations.xml](http://java.net/projects/hj3/sources/svn/show/trunk/ejb/plugin/src/main/resources/org/jvnet/hyperjaxb3/ejb/strategy/customizing/impl/DefaultCustomizations.xml) (please let me know if the link is broken).
+-   [DefaultCustomizations.xml](https://github.com/highsource/hyperjaxb3/blob/master/ejb/plugin/src/main/resources/org/jvnet/hyperjaxb3/ejb/strategy/customizing/impl/DefaultCustomizations.xml) (please let me know if the link is broken).
 
 So when you define your `hj:persistence` customization, you actually override the default `hj:persistence`.
 
